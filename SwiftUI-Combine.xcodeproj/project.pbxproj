@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A0CB53A92E629DA400E328DB /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = A0CB53A82E629DA400E328DB /* Alamofire */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A0CB53812E62999500E328DB /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -22,6 +26,19 @@
 			remoteInfo = "SwiftUI-Combine";
 		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A0CB53C22E62A36800E328DB /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		A0CB53732E62999300E328DB /* SwiftUI-Combine.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "SwiftUI-Combine.app"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -52,6 +69,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A0CB53A92E629DA400E328DB /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +96,7 @@
 				A0CB53752E62999300E328DB /* SwiftUI-Combine */,
 				A0CB53832E62999500E328DB /* SwiftUI-CombineTests */,
 				A0CB538D2E62999500E328DB /* SwiftUI-CombineUITests */,
+				A0CB53C32E62A40000E328DB /* Frameworks */,
 				A0CB53742E62999300E328DB /* Products */,
 			);
 			sourceTree = "<group>";
@@ -92,6 +111,13 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		A0CB53C32E62A40000E328DB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -102,6 +128,7 @@
 				A0CB536F2E62999300E328DB /* Sources */,
 				A0CB53702E62999300E328DB /* Frameworks */,
 				A0CB53712E62999300E328DB /* Resources */,
+				A0CB53C22E62A36800E328DB /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -112,6 +139,8 @@
 			);
 			name = "SwiftUI-Combine";
 			packageProductDependencies = (
+				A0CB53A82E629DA400E328DB /* Alamofire */,
+				A0CB53AA2E629DA400E328DB /* AlamofireDynamic */,
 			);
 			productName = "SwiftUI-Combine";
 			productReference = A0CB53732E62999300E328DB /* SwiftUI-Combine.app */;
@@ -195,6 +224,9 @@
 			);
 			mainGroup = A0CB536A2E62999300E328DB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A0CB53A32E629CAF00E328DB /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A0CB53742E62999300E328DB /* Products */;
 			projectDirPath = "";
@@ -558,6 +590,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A0CB53A32E629CAF00E328DB /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A0CB53A82E629DA400E328DB /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A0CB53A32E629CAF00E328DB /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		A0CB53AA2E629DA400E328DB /* AlamofireDynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A0CB53A32E629CAF00E328DB /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = AlamofireDynamic;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A0CB536B2E62999300E328DB /* Project object */;
 }

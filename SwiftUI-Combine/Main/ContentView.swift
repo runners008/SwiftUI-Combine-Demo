@@ -6,16 +6,26 @@
 //
 
 import SwiftUI
+import Combine
 
 struct ContentView: View {
+    @ObservedObject var viewModel = ContentViewModel()
+    
     var body: some View {
         VStack {
-            Image(systemName: "globe")
+            Image(systemName: "cat")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text(viewModel.text)
+            Button("Tap me") {
+                viewModel.buttonTapped()
+            }
+
         }
         .padding()
+        .onAppear {
+            viewModel.fetchDog()
+        }
     }
 }
 
